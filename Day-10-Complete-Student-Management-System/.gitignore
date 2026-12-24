@@ -1,0 +1,9 @@
+
+node_modules/
+target/
+dist/
+.angular/
+.env
+.env.*
+*.log
+kafka-data/
