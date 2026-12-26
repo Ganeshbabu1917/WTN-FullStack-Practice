@@ -1,0 +1,252 @@
+.management-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #64748b;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding-left: 13px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.search-field input {
+  border: 0;
+  min-width: 0;
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+}
+
+.search-field input:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+.search-field:focus-within {
+  border-color: #0d9488;
+}
+
+.beneficiaries-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.beneficiary-card {
+  min-width: 0;
+}
+
+.beneficiary-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.beneficiary-heading h3 {
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+}
+
+.beneficiary-heading small {
+  color: #64748b;
+}
+
+.beneficiary-avatar {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dff7f3;
+  color: #0f766e;
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.management-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.danger-button {
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.delete-confirm {
+  background: #b91c1c;
+}
+
+.management-form {
+  margin-top: 25px;
+}
+
+.management-form .field {
+  margin-bottom: 20px;
+}
+
+.transaction-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.transaction-table-panel {
+  margin-top: 24px;
+}
+
+.transaction-type-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.entry-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.credit-icon {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.debit-icon {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.pagination-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.notification-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  border-left: 4px solid transparent;
+}
+
+.notification-unread {
+  background: #f0fdfa;
+  border-left-color: #0d9488;
+}
+
+.notification-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #dff7f3;
+  color: #0d9488;
+  flex-shrink: 0;
+}
+
+.notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notification-title h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.notification-content p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.notification-content small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #0d9488;
+  flex-shrink: 0;
+}
+
+.notification-read {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+@media (max-width: 1000px) {
+  .beneficiaries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .transaction-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .transaction-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .notification-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .notification-content {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .notification-item > button {
+    margin-left: auto;
+  }
+}

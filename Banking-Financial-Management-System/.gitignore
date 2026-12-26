@@ -1,0 +1,50 @@
+﻿# Java and Maven
+target/
+*.class
+*.jar
+*.war
+
+# React and Node.js
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+target/
+node_modules/
+dist/
+*.class
+*.jar
+*.log
+*.bak
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+.vscode/
+.idea/
+*.iml
+*-db-password.txt
+jwt-secret.txt
+internal-secret.txt

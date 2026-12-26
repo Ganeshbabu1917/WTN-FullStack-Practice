@@ -1,0 +1,285 @@
+.money-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.money-form-panel {
+  max-width: 800px;
+}
+
+.money-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+.money-form-heading .action-icon {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.money-form-heading h2 {
+  margin-bottom: 6px;
+}
+
+.money-form-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.money-field {
+  margin-bottom: 23px;
+}
+
+.available-balance {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px;
+  background: #f0fdfa;
+  border: 1px solid #b9e5de;
+  border-radius: 9px;
+  color: #0f766e;
+  margin-bottom: 24px;
+}
+
+.available-balance span {
+  font-size: 13px;
+}
+
+.available-balance strong {
+  font-size: 19px;
+}
+
+.amount-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.amount-input > span {
+  padding: 16px;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.amount-input input {
+  border: 0;
+  font-size: 22px;
+  font-weight: 600;
+  min-width: 0;
+}
+
+.amount-input input:focus {
+  box-shadow: none;
+}
+
+.amount-input:focus-within {
+  border-color: #0d9488;
+}
+
+.quick-amounts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.quick-amounts .secondary-button {
+  padding: 9px 13px;
+  font-size: 12px;
+}
+
+.selected-amount {
+  border-color: #0d9488;
+  color: #0d9488;
+  background: #f0fdfa;
+}
+
+.transaction-tip {
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.transaction-tip:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.transaction-tip strong {
+  font-size: 14px;
+}
+
+.transaction-tip p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 8px 0 0;
+}
+
+.beneficiary-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 17px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  margin-bottom: 24px;
+}
+
+.beneficiary-preview small,
+.field-help {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.field-help {
+  margin-top: 10px;
+}
+
+.confirmation-amount {
+  padding: 20px;
+  background: #f0fdfa;
+  border-radius: 10px;
+  text-align: center;
+  color: #0f766e;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+.cancel-button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.receipt-panel {
+  max-width: 750px;
+  margin: 20px auto;
+  text-align: center;
+  padding: 35px;
+}
+
+.receipt-success-icon {
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #15803d;
+  margin: 0 auto 24px;
+}
+
+.receipt-panel > p {
+  color: #64748b;
+}
+
+.receipt-amount {
+  font-size: 40px;
+  color: #10243e;
+  font-weight: 700;
+  margin: 25px 0;
+}
+
+.receipt-details {
+  text-align: left;
+  margin: 20px 0;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.receipt-row > span:first-child {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.receipt-row strong {
+  text-align: right;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.reference-value {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.receipt-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+@media (max-width: 1100px) {
+  .money-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .receipt-panel {
+    padding: 20px;
+  }
+
+  .receipt-row {
+    flex-wrap: wrap;
+  }
+
+  .receipt-row strong {
+    text-align: left;
+  }
+
+  .receipt-amount {
+    font-size: 30px;
+  }
+}
+
+@media print {
+  .sidebar,
+  .header,
+  .main-footer,
+  .receipt-actions,
+  .receipt-panel .icon-button {
+    display: none !important;
+  }
+
+  .main-layout {
+    margin: 0;
+    width: 100%;
+  }
+
+  .page-content {
+    padding: 0;
+  }
+
+  .receipt-panel {
+    box-shadow: none;
+    border: 0;
+    margin: 0;
+    max-width: none;
+  }
+}
